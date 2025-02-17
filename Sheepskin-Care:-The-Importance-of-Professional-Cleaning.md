@@ -1,3 +1,5 @@
+![](https://bxdrycleaners.com/wp-content/uploads/2023/12/longcoat-2.png)
+
 This blog gives information about cleaning of a luxurious material,sheepskin. It is known for its softness and warmth, but it can be delicate. To preserve its texture, beauty, and longevity, it requires specialized care. While home cleaning might seem like a convenient option, improper techniques can lead to damage, including shrinkage or loss of the hide’s natural oils. 
 
 ## Tips for Home Care of Sheepskin
